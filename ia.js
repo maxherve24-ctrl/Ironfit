@@ -54,3 +54,4 @@ export default async function handler(req, res) {
     console.error(e);
     return non(502, 'ia');
   }
+}
